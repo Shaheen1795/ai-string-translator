@@ -1,0 +1,17 @@
+SOFTWARE LICENSE AGREEMENT
+Copyright (c) 2026 Shaheen Biradar
+All rights reserved.
+	1	DEFINITIONS "Software" refers to the plugin, including all source code, binaries, documentation, and associated files provided by the author.
+	2	LICENSE GRANT The author grants the user a limited, non-exclusive, non-transferable, non-sublicensable license to install and use the Software solely for personal or internal business purposes.
+	3	RESTRICTIONS The user shall NOT, without prior written consent from the author:
+	•	Copy, modify, or create derivative works of the Software
+	•	Reverse engineer, decompile, or disassemble the Software
+	•	Distribute, sublicense, rent, lease, or sell the Software
+	•	Remove or alter any proprietary notices or labels
+	4	OWNERSHIP The Software is licensed, not sold. All rights, title, and interest in and to the Software remain with the author.
+	5	LICENSE KEY (IF APPLICABLE) Certain features of the Software may require a valid license key. Unauthorized use, sharing, or distribution of license keys is strictly prohibited and may result in termination of this license.
+	6	TERMINATION This license is effective until terminated. It will terminate automatically if the user fails to comply with any terms of this agreement. Upon termination, the user must cease all use of the Software and delete all copies.
+	7	NO WARRANTY THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+	8	LIMITATION OF LIABILITY IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+	9	GOVERNING LAW This Agreement shall be governed and construed in accordance with the laws of India.
+	10	CONTACT For licensing inquiries, contact: shaheenbiradar@example.com
