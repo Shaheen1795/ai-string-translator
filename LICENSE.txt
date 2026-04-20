@@ -37,4 +37,4 @@ All rights reserved.
    This Agreement shall be governed and construed in accordance with the laws of India.
 
 10. CONTACT
-    For licensing inquiries, contact: [shaheenbiradar@example.com](mailto:shaheenbiradar@example.com)
+    For licensing inquiries, contact: mailto:shaheenbiradar@gmail.com)
